@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #14213d;
+  --color-navy-800: #1b2a4e;
+  --color-canvas: #f5f7fa;
+  --color-ink: #14213d;
+  --color-action: #1d4ed8;
+  --color-action-hover: #1e40af;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+html, body, #root { min-height: 100%; }
+body {
+  @apply bg-canvas text-ink antialiased;
+  font-variant-numeric: tabular-nums;
+  overflow-x: hidden;
+}
+:focus-visible { @apply outline-2 outline-offset-2 outline-action; }
